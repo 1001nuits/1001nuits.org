@@ -1,0 +1,13 @@
+site_name: 1001nuits.org
+site_description: Rencontres poétiques, philosophiques et spirituelles
+site_author: 1001nuits & auteurs
+site_url: https://www.1001nuits.org
+copyright: Chaque texte appartient à son auteur
+theme:
+  name: readthedocs
+extra_css:
+  - styles.css
+nav:
+  - Home: index.md
+  - A propos: apropos.md
+  - About: about.md
