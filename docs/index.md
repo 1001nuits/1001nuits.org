@@ -1,11 +1,16 @@
 # Bienvenue sur 1001nuits.org
 
+## Sections
+
+* [Aphorisms](./aphorisms/aphorisms.md)
+
+
 ## Nouveautés
 
 * 31 juillet 2009 : [A propos d'Edgar Morin](./apropos/edgar-morin.md)
-* 31 juillet 2009 : Aphorisms XXIV
+* 31 juillet 2009 : [Aphorisms XXIV](./aphorisms/aphorisms.md)
 * 30 juillet 2009 : L'empereur et le sage
-* 4 juillet 2009 : Aphorisms XXIII
+* 4 juillet 2009 : [Aphorisms XXIII](./aphorisms/aphorisms.md)
 * 21 mai 2009 : Introduction à l'énergétique psychique et physique
 * 21 mai 2009 : La crédibilité de l'autre
 * 21 mai 2009 : Analyse de la logique de groupe
@@ -19,7 +24,7 @@
 * 21 mai 2009 : Théorie versus modélisation
 * 21 mai 2009 : Poincaré et l'intuitionnisme
 * 21 mai 2009 : Pour une épistémologie de la philosophie
-* 20 mai 2009 : A propos de Michel Foucault
+* 20 mai 2009 : [A propos de Michel Foucault](./apropos/michel-foucault.md)
 * 20 mai 2009 : Métaphysique de l'objet
 * 20 mai 2009 : Le doute agnostique
 * 19 mai 2009 : Journal, premier livre, 151 miniatures, par O'Rey
@@ -36,14 +41,14 @@
 * 19 mai 2009 : III. Désir et plaisir I
 * 19 mai 2009 : II. Les écrits du passé
 * 19 mai 2009 : I. Mensonge
-* 1 mai 2009 : Aphorismes VIII
-* 1 mai 2009 : Aphorismes VII
-* 1 mai 2009 : Aphorismes VI
-* 1 mai 2009 : Aphorismes V
-* 1 mai 2009 : Aphorismes IV
-* 1 mai 2009 : Aphorismes III
-* 1 mai 2009 : Aphorismes II
-* 1 mai 2009 : Aphorismes I
+* 1 mai 2009 : [Aphorismes VIII](./aphorisms/aphorisms.md)
+* 1 mai 2009 : [Aphorismes VII](./aphorisms/aphorisms.md)
+* 1 mai 2009 : [Aphorismes VI](./aphorisms/aphorisms.md)
+* 1 mai 2009 : [Aphorismes V](./aphorisms/aphorisms.md)
+* 1 mai 2009 : [Aphorismes IV](./aphorisms/aphorisms.md)
+* 1 mai 2009 : [Aphorismes III](./aphorisms/aphorisms.md)
+* 1 mai 2009 : [Aphorismes II](./aphorisms/aphorisms.md)
+* 1 mai 2009 : [Aphorismes I](./aphorisms/aphorisms.md)
 * 26 avril 2009 : La Babelisation de l'écrit
 * 26 avril 2009 : La Tour de Babel, par Gustave Doré
 * 26 avril 2009 : Déconstruction du concept de communautarisme
