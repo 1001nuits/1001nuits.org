@@ -5,6 +5,8 @@
 * [A propos d'Edgar Morin](./apropos/edgar-morin.md)
 * [A propos de Michel Foucault](./apropos/michel-foucault.md)
 * [A propos de Michel Onfray](./apropos/michel-onfray.md)
+* [A propos de Nietzsche](./apropos/nietzsche.md)
+* [A propos de l'existentialisme](./apropos/existentialisme.md)
 
 ## Philosophie
 
