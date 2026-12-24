@@ -2,58 +2,110 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://www.1001nuits.org/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/aphorisms/aphorisms-en/</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/aphorisms/aphorisms/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/affectivite-des-concepts/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/arithmetique/</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/baby-boom/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/concept-creux/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/doute-agnostique/</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/edgar-morin/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/entiers-naturels/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/epistemologie/</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/erreurs-conceptuelles/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/existentialisme/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/fanatiques-lecture/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/metaphysique-objet/</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/michel-foucault/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/michel-onfray/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/nietzsche/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/pensee-tautologique/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/poincare/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/reflexion-art/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/reflexion-ensembles/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/role-philosophe/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/rupture/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://www.1001nuits.org/apropos/theorie-modelisation/</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://www.1001nuits.org/apropos/verite/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
 </urlset>
