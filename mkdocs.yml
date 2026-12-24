@@ -9,6 +9,40 @@ extra_css:
   - styles.css
 nav:
   - Home: index.md
-  - A propos: apropos.md
-  - Aphorisms: ./aphorisms/aphorisms.md
-  - About: about.md
+  - Personnages:
+    - A propos d'Edgar Morin: apropos/edgar-morin.md
+    - A propos de l'existentialisme: apropos/existentialisme.md
+    - A propos de Michel Foucault: apropos/michel-foucault.md
+    - A propos de Michel Onfray: apropos/michel-onfray.md
+    - A propos de Nietzsche: apropos/nietzsche.md
+  - Philosophie:
+    - La pensée tautologique: apropos/pensee-tautologique.md
+    - Le concept creux: apropos/concept-creux.md
+    - Structure et dynamique des erreurs conceptuelles: apropos/erreurs-conceptuelles.md
+    - L'affectivité des concepts: apropos/affectivite-des-concepts.md
+    - A propos de la vérité: apropos/verite.md
+    - Le doute agnostique: apropos/doute-agnostique.md
+    - Le rôle du philosophe aujourd'hui: apropos/role-philosophe.md
+    - Pour une épistémologie de la philosophie: apropos/epistemologie.md
+    - Métaphysique de l'objet: apropos/metaphysique-objet.md
+    - Rupture épistémologique et polythéisme: apropos/rupture.md
+  - Sciences:
+    - Arithmétique et nature des objets: apropos/arithmetique.md
+    - De la structuration de l'ensemble des entiers naturels: apropos/entiers-naturels.md
+    - Poincaré et l'intuitionnisme: apropos/poincare.md
+    - Réflexions sur la théorie des ensembles: apropos/reflexion-ensembles.md
+    - Théorie versus modélisation: apropos/theorie-modelisation.md
+  - France:
+    - Baby boom et génération névrose: apropos/baby-boom.md
+    - L'obsession névrotique française de l'universalité: apropos/universalite.md
+    - Les fanatiques de la lecture littérale: apropos/fanatiques-lecture.md
+  - Arts:
+    - Fondation ou l'apologie du système totalitaire: apropos/fondation.md
+    - Réflexion sur l'histoire de l'art: apropos/reflexion-art.md
+  - Psychologie:
+    - Les types psychologiques: apropos/types-psychologiques.md
+  - Aphorisms:
+    - Français: aphorisms/aphorisms.md
+    - English: aphorisms/aphorisms-en.md
+  - A propos:
+    - Apropos: about.md
