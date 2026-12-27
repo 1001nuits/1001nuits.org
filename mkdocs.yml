@@ -9,6 +9,15 @@ extra_css:
   - styles.css
 nav:
   - Home: index.md
+  - Psychologie:
+    - Analyse de la logique de groupe: apropos/logique-groupe.md
+    - Baby boom et génération névrose: apropos/baby-boom.md
+    - Conforter la névrose: apropos/conforter-nevrose.md
+    - Connaître l'autre et se connaître soi: apropos/connaitre-autre.md
+    - Dévalorisation et estime de soi en France: apropos/devalorisation.md
+    - L'obsession névrotique française de l'universalité: apropos/universalite.md
+    - Les fanatiques de la lecture littérale: apropos/fanatiques-lecture.md
+    - Les types psychologiques: apropos/types-psychologiques.md
   - Personnages:
     - A propos d'Edgar Morin: apropos/edgar-morin.md
     - A propos de l'existentialisme: apropos/existentialisme.md
@@ -32,15 +41,9 @@ nav:
     - Poincaré et l'intuitionnisme: apropos/poincare.md
     - Réflexions sur la théorie des ensembles: apropos/reflexion-ensembles.md
     - Théorie versus modélisation: apropos/theorie-modelisation.md
-  - France:
-    - Baby boom et génération névrose: apropos/baby-boom.md
-    - L'obsession névrotique française de l'universalité: apropos/universalite.md
-    - Les fanatiques de la lecture littérale: apropos/fanatiques-lecture.md
   - Arts:
     - Fondation ou l'apologie du système totalitaire: apropos/fondation.md
     - Réflexion sur l'histoire de l'art: apropos/reflexion-art.md
-  - Psychologie:
-    - Les types psychologiques: apropos/types-psychologiques.md
   - Aphorisms:
     - Français: aphorisms/aphorisms.md
     - English: aphorisms/aphorisms-en.md
