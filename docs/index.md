@@ -1,5 +1,11 @@
 # Bienvenue sur 1001nuits.org
 
+![Bandeau04.png](../images/Bandeau04.png)
+
+**Rencontres poétiques, philosophiques et spirituelles**
+
+Note: ce site est la reprise d'un site contenant des écrit d'avant 2010. Tous les textes sont originaux et aucun d'entre eux n'a été réalisé de près ou de loin avec de l'IA,
+
 ## Sections
 
 * [Aphorisms](./aphorisms/aphorisms.md)
@@ -213,5 +219,5 @@
 * Soupçon de violation de copyright
 * Thème (Adolescence - Amour - Archétype - Couple - Empathie - Enfance - Famille - France - Idéologie - Inconscient collectif - Individuation - Jeunisme - Jung - Logique - Manipulation - Mythologie moderne - Névrose - Projection - Romantisme - Scientisme - Sexualité - Type psychologique)
 
-    
+![Labyrinthe2.gif](../images/Labyrinthe2.gif)
 
